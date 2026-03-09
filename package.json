@@ -1,0 +1,11 @@
+{
+  "name": "moxymind_test_task",
+  "version": "1.0.0",
+  "scripts": {
+    "clean": "rm -rf allure-results allure-report reports .pytest_cache",
+    "test": "pytest -v",
+    "test:allure": "npm run clean && pytest -v --alluredir=allure-results",
+    "report": "allure serve allure-results",
+    "report:generate": "allure generate allure-results -o allure-report"
+  }
+}
